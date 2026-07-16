@@ -11,7 +11,7 @@ export const COMPANY = {
   tagline: "Building Tomorrow, Today",
   description:
     "A diversified conglomerate delivering excellence across Agriculture, Construction, Dairy, Tourism, Education, IT Services, Logistics, Real Estate, and Import/Export.",
-  founded: "2026",
+  founded: "2024",
   experience: 15,
 
   contact: {
