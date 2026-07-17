@@ -1,6 +1,6 @@
 /**
  * ============================================================
- * PRACTICE — Central Content Data Store
+ * ARUNYAH — Central Content Data Store
  * All static content exported as typed TypeScript constants.
  * ============================================================
  */
@@ -62,10 +62,10 @@ export const SECTORS: Sector[] = [
     color: '#22C55E',
     icon: 'Sprout',
     description:
-      'Revolutionizing agriculture with innovative farming practices, we focus on enhancing crop production while promoting environmental sustainability.',
+      'Revolutionizing agriculture with innovative farming ARUNYAHs, we focus on enhancing crop production while promoting environmental sustainability.',
     points: [
       'Advanced farming techniques to increase yield',
-      'Sustainable practices for environmental stewardship',
+      'Sustainable ARUNYAHs for environmental stewardship',
       'Modern irrigation and precision agriculture',
     ],
     image: 'https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800&q=80',
@@ -93,7 +93,7 @@ export const SECTORS: Sector[] = [
     points: [
       'Fresh milk and dairy products sourced directly from the farm',
       'Strict quality control to maintain nutritional value',
-      'Sustainable farming practices to protect the environment',
+      'Sustainable farming ARUNYAHs to protect the environment',
     ],
     image: 'https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=800&q=80',
   },
@@ -308,7 +308,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: '2024-12-23',
     title: 'Cultivating the Future of Food',
     description:
-      'Agro farming, a sustainable and eco-friendly approach to agriculture, is gaining traction worldwide. It focuses on integrating agricultural practices with ecological principles.',
+      'Agro farming, a sustainable and eco-friendly approach to agriculture, is gaining traction worldwide. It focuses on integrating agricultural ARUNYAHs with ecological principles.',
     image: 'https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800&q=80',
     author: 'Dinesh',
     category: 'Agriculture',
@@ -349,29 +349,29 @@ export const TEAM: TeamMember[] = [
 
 export const FAQ_DATA: FaqItem[] = [
   {
-    question: 'What sectors does PRACTICE operate in?',
+    question: 'What sectors does ARUNYAH operate in?',
     answer:
-      'PRACTICE operates across 9 diverse sectors: Agriculture, Construction, Dairy Farm, Tour & Travel, Education, IT Services, Import/Export, Logistics, and Real Estate. This diversification allows us to offer comprehensive solutions to our clients.',
+      'ARUNYAH operates across 9 diverse sectors: Agriculture, Construction, Dairy Farm, Tour & Travel, Education, IT Services, Import/Export, Logistics, and Real Estate. This diversification allows us to offer comprehensive solutions to our clients.',
   },
   {
-    question: 'How can I get in touch with PRACTICE?',
+    question: 'How can I get in touch with ARUNYAH?',
     answer:
-      'You can reach us via phone at +91 920-676-0006 or +91 647-354-2670, or by email at PRACTICEenterprises@gmail.com. Our offices are located in Brampton, Ontario, Canada and Shimla, Himachal Pradesh, India.',
+      'You can reach us via phone at +91 920-676-0006 or +91 647-354-2670, or by email at ARUNYAHenterprises@gmail.com. Our offices are located in Brampton, Ontario, Canada and Shimla, Himachal Pradesh, India.',
   },
   {
-    question: 'Does PRACTICE offer international services?',
+    question: 'Does ARUNYAH offer international services?',
     answer:
       'Yes! Through our Import/Export and IT Services divisions, we operate internationally. Our logistics network and trade services span multiple countries, and our IT solutions serve clients globally.',
   },
   {
-    question: 'What makes PRACTICE different from other conglomerates?',
+    question: 'What makes ARUNYAH different from other conglomerates?',
     answer:
       'Our unique strength lies in the synergy between our 9 sectors. For example, our logistics arm supports agriculture and construction; our IT division enhances operations in education and real estate. This cross-sector integration creates exceptional value.',
   },
   {
-    question: 'How can I partner or invest with PRACTICE?',
+    question: 'How can I partner or invest with ARUNYAH?',
     answer:
-      'We welcome partnership inquiries across all our sectors. Please reach out to our business development team at PRACTICEenterprises@gmail.com with your proposal and we will respond within 48 hours.',
+      'We welcome partnership inquiries across all our sectors. Please reach out to our business development team at ARUNYAHenterprises@gmail.com with your proposal and we will respond within 48 hours.',
   },
   {
     question: 'Are your dairy products available for retail purchase?',
@@ -379,12 +379,12 @@ export const FAQ_DATA: FaqItem[] = [
       'Yes, our dairy products are available through our distribution network across Himachal Pradesh and nearby regions. Contact us to find your nearest distribution point or inquire about wholesale partnerships.',
   },
   {
-    question: 'What types of real estate properties does PRACTICE handle?',
+    question: 'What types of real estate properties does ARUNYAH handle?',
     answer:
       'We handle residential properties (apartments, villas, plots), commercial properties (offices, shops, warehouses), and industrial properties. We also offer property management and investment advisory services.',
   },
   {
-    question: 'Does PRACTICE provide IT support for small businesses?',
+    question: 'Does ARUNYAH provide IT support for small businesses?',
     answer:
       'Absolutely. Our IT Services division caters to businesses of all sizes, from startups to large enterprises. We offer custom software development, IT consulting, cybersecurity, and ongoing technical support.',
   },

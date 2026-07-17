@@ -17,8 +17,8 @@ export const COMPANY = {
   contact: {
     phone: "+91 920-676-0006",
     phone2: "+91 647-354-2670",
-    email: "PRACTICEenterprises@gmail.com",
-    email2: "gauravkalia79@gmail.com",
+    email: "arunyahenterprises@gmail.com",
+    email2: "arunyahenterprises.in@gmail.com",
     address:
       "20 Trevino Crescent, Brampton, L6P1L9, Ontario, Canada",
     addressIndia:
@@ -26,10 +26,10 @@ export const COMPANY = {
   },
 
   social: {
-    instagram: "https://www.instagram.com/PRACTICEenterprises/",
-    linkedin: "https://www.linkedin.com/company/PRACTICE-enterprises-pvt",
-    twitter: "https://www.instagram.com/PRACTICEenterprises/",
-    facebook: "https://www.instagram.com/PRACTICEenterprises/",
+    instagram: "https://www.instagram.com/ARUNYAHenterprises/",
+    linkedin: "https://www.linkedin.com/company/ARUNYAH-enterprises-pvt",
+    twitter: "https://www.instagram.com/ARUNYAHenterprises/",
+    facebook: "https://www.instagram.com/ARUNYAHenterprises/",
   },
 
   leadership: {

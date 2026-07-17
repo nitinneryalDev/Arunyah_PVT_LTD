@@ -3,7 +3,7 @@ import { DM_Sans, Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { COMPANY } from "@/config/company";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://practicepvtltd.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://ARUNYAHpvtltd.com";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],

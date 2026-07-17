@@ -24,7 +24,7 @@ export default function AboutPage() {
             Est. {COMPANY.founded}
           </div>
           <h1 className="text-display-xl text-white mb-6">
-            The <span className="brand-gradient-text">PRACTICE</span> Story
+            The <span className="brand-gradient-text">ARUNYAH</span> Story
           </h1>
           <p className="mx-auto max-w-3xl text-lg text-white/80 font-body leading-relaxed">
             From humble beginnings in {COMPANY.founded} to a diversified conglomerate spanning multiple thriving sectors. We build, grow, and innovate to shape a better tomorrow.
@@ -87,7 +87,7 @@ export default function AboutPage() {
       {/* ── LEADERSHIP ────────────────────────────────────────────────── */}
       <section className="section-padding bg-white">
         <div className="container-content text-center mb-16 animate-fade-up delay-5">
-          <span className="eyebrow">The Minds Behind Practice</span>
+          <span className="eyebrow">The Minds Behind ARUNYAH</span>
           <h2 className="text-display-md text-[#05065b]">Leadership Team</h2>
         </div>
         <div className="container-content grid md:grid-cols-2 gap-8 max-w-4xl animate-fade-up delay-6">
@@ -115,7 +115,7 @@ export default function AboutPage() {
               <h3 className="font-display font-bold text-2xl text-[#05065b] mb-1">{COMPANY.leadership.cmo.name}</h3>
               <p className="font-ui font-semibold text-[#e18132] mb-4">{COMPANY.leadership.cmo.role}</p>
               <p className="text-gray-500 font-body text-sm leading-relaxed">
-                Driving brand strategy, market expansion, and customer relations. Ensuring the PRACTICE name remains synonymous with trust globally.
+                Driving brand strategy, market expansion, and customer relations. Ensuring the ARUNYAH name remains synonymous with trust globally.
               </p>
             </CardContent>
           </Card>

@@ -3,13 +3,13 @@ const path = require('path');
 
 const transcriptPath = '/Users/2sd-065/.gemini/antigravity/brain/422a9e86-ea0f-4e91-a47f-628fd11b7482/.system_generated/logs/transcript_full.jsonl';
 const targetFiles = [
-  '/Users/2sd-065/.gemini/antigravity/scratch/practice-erp/src/app/(public)/contact/page.tsx',
-  '/Users/2sd-065/.gemini/antigravity/scratch/practice-erp/src/app/(public)/page.tsx',
-  '/Users/2sd-065/.gemini/antigravity/scratch/practice-erp/src/app/(public)/about/page.tsx',
-  '/Users/2sd-065/.gemini/antigravity/scratch/practice-erp/src/app/(public)/services/page.tsx',
-  '/Users/2sd-065/.gemini/antigravity/scratch/practice-erp/src/app/(public)/services/[slug]/page.tsx',
-  '/Users/2sd-065/.gemini/antigravity/scratch/practice-erp/src/app/globals.css',
-  '/Users/2sd-065/.gemini/antigravity/scratch/practice-erp/src/app/layout.tsx'
+  '/Users/2sd-065/.gemini/antigravity/scratch/ARUNYAH-erp/src/app/(public)/contact/page.tsx',
+  '/Users/2sd-065/.gemini/antigravity/scratch/ARUNYAH-erp/src/app/(public)/page.tsx',
+  '/Users/2sd-065/.gemini/antigravity/scratch/ARUNYAH-erp/src/app/(public)/about/page.tsx',
+  '/Users/2sd-065/.gemini/antigravity/scratch/ARUNYAH-erp/src/app/(public)/services/page.tsx',
+  '/Users/2sd-065/.gemini/antigravity/scratch/ARUNYAH-erp/src/app/(public)/services/[slug]/page.tsx',
+  '/Users/2sd-065/.gemini/antigravity/scratch/ARUNYAH-erp/src/app/globals.css',
+  '/Users/2sd-065/.gemini/antigravity/scratch/ARUNYAH-erp/src/app/layout.tsx'
 ];
 
 // Read all lines

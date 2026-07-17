@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { LogOut, ShieldCheck, LayoutDashboard } from "lucide-react";
 import { COMPANY } from "@/config/company";
 
-const AUTH_KEY = "practice-admin-auth";
+const AUTH_KEY = "ARUNYAH-admin-auth";
 
 export default function AdminDashboardPage() {
   const router = useRouter();

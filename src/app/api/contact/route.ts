@@ -93,7 +93,7 @@ function buildEmailHtml(payload: ContactPayload) {
 async function sendViaResend(payload: ContactPayload) {
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO_EMAIL || COMPANY.contact.email;
-  const from = process.env.CONTACT_FROM_EMAIL || "PRACTICE Website <onboarding@resend.dev>";
+  const from = process.env.CONTACT_FROM_EMAIL || "ARUNYAH Website <onboarding@resend.dev>";
 
   if (!apiKey) {
     console.info("Contact form submission accepted without RESEND_API_KEY:", {

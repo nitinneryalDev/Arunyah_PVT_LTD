@@ -7,7 +7,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
 const SECTORS = [
-  { name: "Agriculture", slug: "agriculture", color: "#22C55E", emoji: "🌾", desc: "Precision farming & sustainable agriculture practices.", points: ["Crop Innovation", "Soil Health", "Drone Tech"] },
+  { name: "Agriculture", slug: "agriculture", color: "#22C55E", emoji: "🌾", desc: "Precision farming & sustainable agriculture ARUNYAHs.", points: ["Crop Innovation", "Soil Health", "Drone Tech"] },
   { name: "Construction", slug: "construction", color: "#F59E0B", emoji: "🏗️", desc: "Residential, commercial & infrastructure development.", points: ["Luxury Housing", "Infrastructure", "Green Building"] },
   { name: "Dairy Farm", slug: "dairy", color: "#3B82F6", emoji: "🐄", desc: "Farm-fresh dairy products with unbroken cold chain.", points: ["Fresh Milk", "Artisanal Cheese", "Zero Additives"] },
   { name: "Tour & Travel", slug: "tourism", color: "#EC4899", emoji: "✈️", desc: "Curated Himalayan travel & tourism experiences.", points: ["Himalayan Treks", "Custom Stays", "Corporate Retreats"] },

@@ -30,7 +30,7 @@ const highlights = [
   "Innovation-Driven Approach",
   "Client-Centric Philosophy",
   "Global Reach & Local Expertise",
-  "Sustainable Business Practices",
+  "Sustainable Business ARUNYAHs",
 ];
 
 const fadeUp = {
@@ -219,7 +219,7 @@ export default function HomePage() {
               <div className="relative rounded-3xl overflow-hidden h-96 shadow-2xl">
                 <img
                   src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&q=80"
-                  alt="PRACTICE business meeting"
+                  alt="ARUNYAH business meeting"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />

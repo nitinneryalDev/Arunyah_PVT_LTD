@@ -74,7 +74,7 @@ const BLOGS = [
     id: 6,
     date: '2024-12-23',
     title: 'Cultivating the Future of Food',
-    desc: 'Agro farming, a sustainable approach to agriculture, focuses on integrating agricultural practices with ecological principles.',
+    desc: 'Agro farming, a sustainable approach to agriculture, focuses on integrating agricultural ARUNYAHs with ecological principles.',
     image: 'https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800&q=80',
     author: 'Dinesh',
     category: 'Agriculture',

@@ -34,7 +34,7 @@ const FAQS = [
   {
     id: "q4",
     question: `What makes ${COMPANY.name} different from other companies?`,
-    answer: `${COMPANY.name} stands apart through three pillars: integration, integrity, and innovation. As a conglomerate, we leverage synergies across our divisions — for example, our logistics network supports our agriculture and dairy divisions, while our IT services power our real estate and education platforms. Our leadership team brings extensive combined experience, and we are deeply committed to sustainable and ethical business practices. We don't just deliver services; we build lasting relationships.`,
+    answer: `${COMPANY.name} stands apart through three pillars: integration, integrity, and innovation. As a conglomerate, we leverage synergies across our divisions — for example, our logistics network supports our agriculture and dairy divisions, while our IT services power our real estate and education platforms. Our leadership team brings extensive combined experience, and we are deeply committed to sustainable and ethical business ARUNYAHs. We don't just deliver services; we build lasting relationships.`,
     category: "General",
   },
   {
@@ -51,7 +51,7 @@ const FAQS = [
   },
   {
     id: "q7",
-    question: "What types of real estate properties does PRACTICE handle?",
+    question: "What types of real estate properties does ARUNYAH handle?",
     answer: `Our Real Estate division covers the full spectrum of property types: residential apartments and villas, commercial office spaces and retail units, industrial and warehouse properties, and land parcels for development. We serve buyers, sellers, developers, and investors. Our services include property search and matching, legal and documentation support, property management, and investment advisory. We maintain an active, growing portfolio of listings and a strong track record of successful property transactions across North India.`,
     category: "Real Estate",
   },

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { BLOG_POSTS, DESTINATIONS, SECTORS } from "@/lib/data";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://practicepvtltd.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://ARUNYAHpvtltd.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

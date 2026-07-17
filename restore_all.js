@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const transcriptPath = '/Users/2sd-065/.gemini/antigravity/brain/422a9e86-ea0f-4e91-a47f-628fd11b7482/.system_generated/logs/transcript_full.jsonl';
-const projectRoot = '/Users/2sd-065/.gemini/antigravity/scratch/practice-erp';
+const projectRoot = '/Users/2sd-065/.gemini/antigravity/scratch/ARUNYAH-erp';
 
 const history = {};
 

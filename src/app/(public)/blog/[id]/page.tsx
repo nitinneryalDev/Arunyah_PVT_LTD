@@ -16,12 +16,12 @@ const BLOGS = [
     desc: 'Discover the latest trends in warehouse automation and how they are revolutionizing supply chain management. Learn about robotics and AI benefits.',
     image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=85',
     author: 'Gaurav Choudary',
-    authorBio: 'Head of Logistics Innovation at PRACTICE. 10+ years in supply chain management and warehouse operations.',
+    authorBio: 'Head of Logistics Innovation at ARUNYAH. 10+ years in supply chain management and warehouse operations.',
     category: 'Logistics',
     readTime: '5 min',
     content: `
       <h2>The Automation Revolution in Modern Warehouses</h2>
-      <p>The warehousing industry is undergoing one of the most profound transformations in its history. Driven by e-commerce growth, labor shortages, and the relentless demand for faster delivery, warehouse automation has shifted from a luxury to a necessity. At PRACTICE Logistics, we are at the forefront of this revolution.</p>
+      <p>The warehousing industry is undergoing one of the most profound transformations in its history. Driven by e-commerce growth, labor shortages, and the relentless demand for faster delivery, warehouse automation has shifted from a luxury to a necessity. At ARUNYAH Logistics, we are at the forefront of this revolution.</p>
 
       <h2>Robotics: The New Warehouse Workforce</h2>
       <p>Autonomous Mobile Robots (AMRs) and Automated Guided Vehicles (AGVs) are now commonplace in leading warehouses. These systems can operate 24/7 without fatigue, reducing pick-and-pack times by up to 60%. Unlike rigid conveyor systems of the past, modern AMRs are flexible — they navigate dynamically using LIDAR and computer vision, adapting to changing warehouse layouts in real time.</p>
@@ -35,7 +35,7 @@ const BLOGS = [
       <p>Automation does not eliminate the need for human workers — it transforms their roles. The future warehouse workforce will be composed of robot fleet managers, data analysts, and automation technicians. Investment in reskilling is therefore as important as investment in technology itself. Companies that neglect the human dimension of automation will find their ROI significantly reduced by poor adoption and high turnover.</p>
 
       <h2>What's Next: Fully Autonomous Fulfillment Centers</h2>
-      <p>The next frontier is the lights-out warehouse — facilities that operate with minimal human presence. While fully autonomous fulfillment centers remain a future vision for most industries, they are already operational in select high-volume sectors. At PRACTICE, we are piloting hybrid automation models that blend autonomous systems with human oversight, delivering the benefits of both approaches while managing the operational risks inherent in full automation.</p>
+      <p>The next frontier is the lights-out warehouse — facilities that operate with minimal human presence. While fully autonomous fulfillment centers remain a future vision for most industries, they are already operational in select high-volume sectors. At ARUNYAH, we are piloting hybrid automation models that blend autonomous systems with human oversight, delivering the benefits of both approaches while managing the operational risks inherent in full automation.</p>
     `,
   },
   {
@@ -45,7 +45,7 @@ const BLOGS = [
     desc: 'Explore the challenges and opportunities in global logistics. We delve into the impact of e-commerce on supply chain management.',
     image: 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=1200&q=85',
     author: 'Satyam Ansari',
-    authorBio: 'Senior Supply Chain Analyst at PRACTICE. Specialist in international trade routes and customs compliance.',
+    authorBio: 'Senior Supply Chain Analyst at ARUNYAH. Specialist in international trade routes and customs compliance.',
     category: 'Logistics',
     readTime: '7 min',
     content: `
@@ -53,14 +53,14 @@ const BLOGS = [
       <p>Global logistics has never been more complex — or more important. The pandemic exposed critical vulnerabilities in supply chains that businesses once took for granted. Port congestions, container shortages, and geopolitical disruptions created a perfect storm that rippled across every industry. As we enter a new era, both challenges and extraordinary opportunities define the global logistics landscape.</p>
 
       <h2>The E-Commerce Effect</h2>
-      <p>E-commerce has fundamentally rewired consumer expectations. Next-day delivery, once a premium offering, is now a baseline expectation. This has forced logistics providers to invest massively in last-mile infrastructure, urban micro-fulfillment centers, and flexible delivery networks that can handle demand spikes without breaking. PRACTICE Logistics has responded by expanding its urban delivery hubs across Tier-1 and Tier-2 Indian cities.</p>
+      <p>E-commerce has fundamentally rewired consumer expectations. Next-day delivery, once a premium offering, is now a baseline expectation. This has forced logistics providers to invest massively in last-mile infrastructure, urban micro-fulfillment centers, and flexible delivery networks that can handle demand spikes without breaking. ARUNYAH Logistics has responded by expanding its urban delivery hubs across Tier-1 and Tier-2 Indian cities.</p>
       <p>Cross-border e-commerce presents its own complexities. Customs regulations, tariff classifications, and compliance requirements vary dramatically between countries, creating significant overhead for businesses trying to sell internationally. Our trade compliance team helps clients navigate these complexities with automated documentation and real-time regulatory updates.</p>
 
       <h2>Geopolitical Risks and Supply Chain Resilience</h2>
       <p>Recent geopolitical tensions have underscored the danger of over-reliance on single-source suppliers. The concept of "China plus one" — maintaining a primary supplier relationship while developing secondary sources in alternative geographies — has gained significant traction. Businesses are actively diversifying into Vietnam, India, and Southeast Asia as strategic supply chain buffers.</p>
 
       <h2>Green Logistics: Sustainability as a Competitive Advantage</h2>
-      <p>Environmental sustainability has moved from nice-to-have to business-critical. Major shippers now include carbon footprint metrics in their logistics RFPs, and regulators in the EU and increasingly in Asia are introducing carbon border adjustment mechanisms. PRACTICE Logistics is investing in CNG and EV fleets, optimizing route planning for fuel efficiency, and exploring rail-based intermodal solutions to reduce our clients' Scope 3 emissions.</p>
+      <p>Environmental sustainability has moved from nice-to-have to business-critical. Major shippers now include carbon footprint metrics in their logistics RFPs, and regulators in the EU and increasingly in Asia are introducing carbon border adjustment mechanisms. ARUNYAH Logistics is investing in CNG and EV fleets, optimizing route planning for fuel efficiency, and exploring rail-based intermodal solutions to reduce our clients' Scope 3 emissions.</p>
 
       <h2>Technology as the Great Equalizer</h2>
       <p>Cloud-based logistics platforms, IoT-enabled cargo tracking, and blockchain-based bill of lading solutions are democratizing access to sophisticated logistics capabilities. Small and medium enterprises can now access real-time visibility into their shipments, dynamic freight rate comparisons, and automated customs filing — tools that were once the exclusive domain of Fortune 500 companies.</p>
@@ -73,7 +73,7 @@ const BLOGS = [
     desc: 'Dairy products are an essential part of a balanced diet, providing vital nutrients such as calcium, protein, and vitamins.',
     image: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?w=1200&q=85',
     author: 'Rajat Mahajan',
-    authorBio: 'Nutrition specialist and Farm Operations Manager at PRACTICE Dairy. Passionate about farm-to-table transparency.',
+    authorBio: 'Nutrition specialist and Farm Operations Manager at ARUNYAH Dairy. Passionate about farm-to-table transparency.',
     category: 'Dairy',
     readTime: '4 min',
     content: `
@@ -82,7 +82,7 @@ const BLOGS = [
 
       <h2>The Calcium and Bone Health Connection</h2>
       <p>Dairy is the single richest dietary source of calcium, providing approximately 300mg per cup of milk. Calcium, in combination with Vitamin D and phosphorus — also abundant in dairy — is critical for bone mineralization throughout life. Adolescents who consume adequate dairy build stronger peak bone mass, reducing fracture risk and osteoporosis in later decades. For the elderly, dairy consumption has been linked to preserved muscle mass and reduced fall risk.</p>
-      <p>At PRACTICE Dairy, our products undergo rigorous quality testing to ensure they deliver the full spectrum of these nutrients, without added preservatives or adulterants that diminish nutritional value.</p>
+      <p>At ARUNYAH Dairy, our products undergo rigorous quality testing to ensure they deliver the full spectrum of these nutrients, without added preservatives or adulterants that diminish nutritional value.</p>
 
       <h2>Protein Quality and Satiety</h2>
       <p>Dairy proteins — whey and casein — are complete proteins containing all essential amino acids. Whey protein in particular is rapidly absorbed, making it ideal for post-exercise muscle repair. Casein, being slow-digesting, provides sustained amino acid release overnight. Greek yogurt and paneer are especially protein-dense, making them excellent choices for vegetarians seeking to maintain adequate protein intake.</p>
@@ -90,8 +90,8 @@ const BLOGS = [
       <h2>Probiotic Power of Fermented Dairy</h2>
       <p>Fermented dairy products like dahi (yogurt) and lassi are rich in live probiotic cultures that support gut microbiome health. A balanced gut microbiome has wide-ranging implications for immunity, mental health, and metabolic function. Traditional Indian fermented dairy carries specific Lactobacillus strains with centuries of documented health benefits.</p>
 
-      <h2>Sustainable Dairy Farming at PRACTICE</h2>
-      <p>Our dairy farms in Himachal Pradesh prioritize animal welfare, clean feeding practices, and minimal use of antibiotics. Our cows are pasture-fed where possible and maintained in low-stress environments, which directly improves milk quality and nutritional density. We believe that ethical farming and superior nutrition are inseparable.</p>
+      <h2>Sustainable Dairy Farming at ARUNYAH</h2>
+      <p>Our dairy farms in Himachal Pradesh prioritize animal welfare, clean feeding ARUNYAHs, and minimal use of antibiotics. Our cows are pasture-fed where possible and maintained in low-stress environments, which directly improves milk quality and nutritional density. We believe that ethical farming and superior nutrition are inseparable.</p>
     `,
   },
   {
@@ -101,7 +101,7 @@ const BLOGS = [
     desc: 'IT is rapidly evolving with AI/ML, cloud computing, and 5G driving innovation. Cybersecurity threats are increasing.',
     image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=85',
     author: 'Sabhya Thapa',
-    authorBio: 'CTO Advisor and Digital Transformation Lead at PRACTICE IT Services. Expert in enterprise cloud architecture.',
+    authorBio: 'CTO Advisor and Digital Transformation Lead at ARUNYAH IT Services. Expert in enterprise cloud architecture.',
     category: 'Technology',
     readTime: '6 min',
     content: `
@@ -110,7 +110,7 @@ const BLOGS = [
 
       <h2>Artificial Intelligence: From Tool to Partner</h2>
       <p>Generative AI has crossed the threshold from narrow specialist tool to general-purpose business partner. Large language models are drafting contracts, analyzing financial statements, writing code, and generating marketing content at superhuman speed. The competitive advantage no longer lies in access to AI — it lies in the quality of data and prompts you bring to it, and in the organizational culture that knows how to act on AI-generated insights.</p>
-      <p>At PRACTICE IT Services, we help clients audit their data assets, design AI-ready infrastructure, and develop governance frameworks that ensure responsible, compliant AI adoption.</p>
+      <p>At ARUNYAH IT Services, we help clients audit their data assets, design AI-ready infrastructure, and develop governance frameworks that ensure responsible, compliant AI adoption.</p>
 
       <h2>Cloud-Native Architecture</h2>
       <p>The shift from lift-and-shift cloud migrations to genuinely cloud-native application development is accelerating. Containerization, microservices, and serverless computing enable applications that scale automatically, update continuously, and recover instantly from failures. For businesses running on-premise legacy systems, this represents a significant architectural rethinking — but one that pays dividends in agility and cost efficiency.</p>
@@ -119,7 +119,7 @@ const BLOGS = [
       <p>5G networks are enabling a new class of applications that were previously impossible: real-time industrial automation, remote surgery, AR/VR collaboration, and connected vehicle networks. When combined with edge computing — processing data at the network edge rather than in centralized data centers — 5G creates ultra-low-latency compute environments that bring intelligence directly to the point of action.</p>
 
       <h2>The Cybersecurity Imperative</h2>
-      <p>Every technological advance increases the attack surface for cybercriminals. Ransomware attacks have become industrial-scale operations targeting hospitals, utilities, and critical infrastructure. Zero-trust security architecture — the principle that no user or device is inherently trusted — has become the gold standard for enterprise security design. Our security practice helps clients implement identity-centric zero-trust frameworks and build incident response capabilities before they are needed.</p>
+      <p>Every technological advance increases the attack surface for cybercriminals. Ransomware attacks have become industrial-scale operations targeting hospitals, utilities, and critical infrastructure. Zero-trust security architecture — the principle that no user or device is inherently trusted — has become the gold standard for enterprise security design. Our security ARUNYAH helps clients implement identity-centric zero-trust frameworks and build incident response capabilities before they are needed.</p>
     `,
   },
   {
@@ -129,7 +129,7 @@ const BLOGS = [
     desc: 'Packaging is more than just a container. Sustainable packaging options are gaining importance as consumers prioritize eco-friendly choices.',
     image: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=1200&q=85',
     author: 'Rahul Kapalta',
-    authorBio: 'Sustainability Director at PRACTICE. Driving eco-conscious initiatives across all business divisions.',
+    authorBio: 'Sustainability Director at ARUNYAH. Driving eco-conscious initiatives across all business divisions.',
     category: 'Sustainability',
     readTime: '5 min',
     content: `
@@ -137,7 +137,7 @@ const BLOGS = [
       <p>The global packaging industry generates over 140 million tons of plastic waste annually, a crisis that is reshaping consumer expectations, regulatory environments, and brand reputations. Sustainable packaging has evolved from an ethical aspiration to a critical business strategy — one that affects everything from shelf appeal to market access in increasingly eco-conscious markets.</p>
 
       <h2>Beyond Recyclability: The Full Sustainability Spectrum</h2>
-      <p>Many companies have rushed to label their packaging "recyclable" without examining whether it is actually recycled in practice. The inconvenient truth is that recyclability is a theoretical property; what matters is whether collection infrastructure, sortation facilities, and end markets exist to close the loop. True sustainable packaging considers the entire lifecycle — from raw material sourcing through end-of-life disposal — using tools like Life Cycle Assessment (LCA) to quantify environmental impact objectively.</p>
+      <p>Many companies have rushed to label their packaging "recyclable" without examining whether it is actually recycled in ARUNYAH. The inconvenient truth is that recyclability is a theoretical property; what matters is whether collection infrastructure, sortation facilities, and end markets exist to close the loop. True sustainable packaging considers the entire lifecycle — from raw material sourcing through end-of-life disposal — using tools like Life Cycle Assessment (LCA) to quantify environmental impact objectively.</p>
 
       <h2>Innovative Materials Leading the Transition</h2>
       <p>Bio-based plastics derived from sugarcane, corn starch, or agricultural waste offer reduced carbon footprints compared to petrochemical plastics. Mushroom-based mycelium packaging provides fully compostable cushioning that outperforms polystyrene in certain applications. Seaweed-derived packaging is emerging for single-use food applications. Meanwhile, paper-based alternatives — when responsibly sourced — continue to offer excellent sustainability credentials across a wide range of use cases.</p>
@@ -145,18 +145,18 @@ const BLOGS = [
       <h2>The Business Case for Sustainable Packaging</h2>
       <p>Sustainable packaging is not just an environmental imperative — it is a commercial opportunity. Premium consumers consistently signal willingness to pay more for environmentally responsible packaging. Retailers increasingly require sustainability certifications as a condition of shelf placement. And regulatory trends in the EU, India, and across Asia are moving decisively toward extended producer responsibility (EPR) schemes that will make sustainable packaging economically mandatory.</p>
 
-      <h2>PRACTICE's Commitment</h2>
-      <p>Across our logistics and agriculture divisions, PRACTICE is actively transitioning to sustainable packaging standards. We have committed to eliminating single-use plastics from our internal operations by 2026 and are partnering with certified sustainable suppliers across our supply chain. We believe that environmental responsibility and business profitability are not trade-offs — they are aligned long-term interests.</p>
+      <h2>ARUNYAH's Commitment</h2>
+      <p>Across our logistics and agriculture divisions, ARUNYAH is actively transitioning to sustainable packaging standards. We have committed to eliminating single-use plastics from our internal operations by 2026 and are partnering with certified sustainable suppliers across our supply chain. We believe that environmental responsibility and business profitability are not trade-offs — they are aligned long-term interests.</p>
     `,
   },
   {
     id: 6,
     date: '2024-12-23',
     title: 'Cultivating the Future of Food',
-    desc: 'Agro farming, a sustainable approach to agriculture, focuses on integrating agricultural practices with ecological principles.',
+    desc: 'Agro farming, a sustainable approach to agriculture, focuses on integrating agricultural ARUNYAHs with ecological principles.',
     image: 'https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=1200&q=85',
     author: 'Dinesh',
-    authorBio: 'Agronomy Lead at PRACTICE Agriculture. Specialist in precision farming and soil health restoration.',
+    authorBio: 'Agronomy Lead at ARUNYAH Agriculture. Specialist in precision farming and soil health restoration.',
     category: 'Agriculture',
     readTime: '5 min',
     content: `
@@ -164,8 +164,8 @@ const BLOGS = [
       <p>Global agriculture faces a paradox: it must feed a world population projected to reach 10 billion by 2050, while simultaneously reducing its environmental footprint, conserving freshwater resources, and adapting to a climate system that is becoming increasingly unpredictable. Resolving this paradox demands nothing less than a fundamental transformation of how we grow, distribute, and consume food.</p>
 
       <h2>The Principles of Agroecology</h2>
-      <p>Agroecological farming applies ecological science to agricultural design. Rather than treating farms as input-output factories, it treats them as ecosystems — complex, interconnected systems whose health and productivity depend on biodiversity, soil biology, and landscape integration. Practices like intercropping, cover cropping, crop rotation, and integrated pest management reduce dependency on external inputs while building long-term soil fertility.</p>
-      <p>PRACTICE Agriculture's farms in Himachal Pradesh are proving grounds for these principles. Our multi-crop systems yield comparable returns to conventional monocultures while significantly reducing input costs and improving soil organic matter year over year.</p>
+      <p>Agroecological farming applies ecological science to agricultural design. Rather than treating farms as input-output factories, it treats them as ecosystems — complex, interconnected systems whose health and productivity depend on biodiversity, soil biology, and landscape integration. ARUNYAHs like intercropping, cover cropping, crop rotation, and integrated pest management reduce dependency on external inputs while building long-term soil fertility.</p>
+      <p>ARUNYAH Agriculture's farms in Himachal Pradesh are proving grounds for these principles. Our multi-crop systems yield comparable returns to conventional monocultures while significantly reducing input costs and improving soil organic matter year over year.</p>
 
       <h2>Precision Agriculture: Technology in the Field</h2>
       <p>Satellite imagery, drone surveillance, IoT soil sensors, and AI-driven analytics are giving farmers unprecedented visibility into the state of their fields. Variable-rate application systems deliver fertilizers and pesticides with pinpoint accuracy, reducing waste and environmental contamination while maintaining or improving yields. Predictive models fueled by weather data and crop growth algorithms help farmers make planting, irrigation, and harvest decisions with greater confidence.</p>
@@ -174,7 +174,7 @@ const BLOGS = [
       <p>Agriculture accounts for approximately 70% of global freshwater withdrawals, making water stewardship inseparable from sustainable farming. Drip irrigation, deficit irrigation scheduling, rainwater harvesting, and the use of drought-tolerant crop varieties are among the tools that progressive farmers are deploying to produce more food with less water. In Himachal Pradesh, where glacier retreat is already affecting river flow, water stewardship is not a future concern — it is a present necessity.</p>
 
       <h2>From Farm to Fork: Reducing Food Loss</h2>
-      <p>One-third of all food produced globally is lost or wasted between farm and consumer. Improving post-harvest handling, cold chain infrastructure, and market linkages for smallholder farmers is therefore one of the highest-leverage sustainability interventions available. PRACTICE Agriculture is investing in rural cold storage facilities and farmer producer organization (FPO) support to close the post-harvest gap for farmers in our supply chain.</p>
+      <p>One-third of all food produced globally is lost or wasted between farm and consumer. Improving post-harvest handling, cold chain infrastructure, and market linkages for smallholder farmers is therefore one of the highest-leverage sustainability interventions available. ARUNYAH Agriculture is investing in rural cold storage facilities and farmer producer organization (FPO) support to close the post-harvest gap for farmers in our supply chain.</p>
     `,
   },
 ];

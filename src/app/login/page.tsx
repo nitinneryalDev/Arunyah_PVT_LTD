@@ -8,7 +8,7 @@ import { COMPANY } from "@/config/company";
 
 const ADMIN_USERNAME = "admin";
 const ADMIN_PASSWORD = "Admin@123";
-const AUTH_KEY = "practice-admin-auth";
+const AUTH_KEY = "ARUNYAH-admin-auth";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -71,7 +71,7 @@ export default function LoginPage() {
           </div>
 
           <h1 className="text-display-md text-white mb-4">
-            Welcome back to <span className="brand-gradient-text">PRACTICE</span>
+            Welcome back to <span className="brand-gradient-text">ARUNYAH</span>
           </h1>
           <p className="text-white/70 text-lg leading-relaxed">
             Sign in to manage content and operations across every division of the conglomerate — securely, in one place.
